@@ -1,0 +1,9 @@
+<resources>
+    <color name="icon_bg">#006A4E</color>
+    <color name="brand">#006A4E</color>
+    <color name="text">#000000</color>
+    <color name="text_secondary">#333333</color>
+    <color name="warning_bg">#FFF3CD</color>
+    <color name="warning_text">#5C3B00</color>
+    <color name="screen_bg">#FFFFFF</color>
+</resources>

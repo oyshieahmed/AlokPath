@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/goHome"
+        style="@style/HomeButton"
+        android:text="@string/go_home" />
+
+    <TextView
+        android:id="@+id/status"
+        style="@style/StatusText"
+        android:textSize="22sp" />
+
+    <ProgressBar
+        android:id="@+id/progress"
+        style="@android:style/Widget.Material.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:importantForAccessibility="no"
+        android:max="100" />
+
+    <!-- Fills the middle of the screen, so that it is found without seeing it. -->
+    <Button
+        android:id="@+id/cancel"
+        style="@style/BigButton"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="24dp"
+        android:text="@string/cancel"
+        android:textSize="32sp" />
+
+    <Button
+        android:id="@+id/retry"
+        style="@style/BigButton"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="@string/try_again"
+        android:textSize="32sp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/voiceCommand"
+        style="@style/BigButton"
+        android:text="@string/voice_command"
+        android:textStyle="bold" />
+</LinearLayout>

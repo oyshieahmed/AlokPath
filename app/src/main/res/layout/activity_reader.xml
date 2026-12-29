@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <Button
+        android:id="@+id/goHome"
+        style="@style/HomeButton"
+        android:text="@string/go_home" />
+
+    <TextView
+        android:id="@+id/docTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:accessibilityHeading="true"
+        android:textColor="@color/text"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/position"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_secondary"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/status"
+        style="@style/StatusText"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/installVoice"
+        style="@style/BigButton"
+        android:text="@string/install_voice"
+        android:visibility="gone" />
+
+    <ScrollView
+        android:id="@+id/textScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/blockText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingMultiplier="1.2"
+            android:textColor="@color/text"
+            android:textIsSelectable="true"
+            android:textSize="26sp" />
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/previous"
+            style="@style/ControlButton"
+            android:text="@string/previous" />
+
+        <Button
+            android:id="@+id/playPause"
+            style="@style/ControlButton"
+            android:text="@string/play"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/next"
+            style="@style/ControlButton"
+            android:text="@string/next" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/stop"
+            style="@style/ControlButton"
+            android:text="@string/stop" />
+
+        <Button
+            android:id="@+id/repeat"
+            style="@style/ControlButton"
+            android:contentDescription="@string/repeat_from_start"
+            android:text="@string/repeat" />
+
+        <Button
+            android:id="@+id/bookmark"
+            style="@style/ControlButton"
+            android:text="@string/bookmark_add" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/slower"
+            style="@style/ControlButton"
+            android:text="@string/slower" />
+
+        <Button
+            android:id="@+id/faster"
+            style="@style/ControlButton"
+            android:text="@string/faster" />
+
+        <Button
+            android:id="@+id/voice"
+            style="@style/ControlButton"
+            android:text="@string/voice" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/bookmarks"
+            style="@style/ControlButton"
+            android:text="@string/bookmarks" />
+
+        <Button
+            android:id="@+id/edit"
+            style="@style/ControlButton"
+            android:text="@string/edit_text" />
+
+        <Button
+            android:id="@+id/buttonMap"
+            style="@style/ControlButton"
+            android:text="@string/button_map_short" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/voiceCommand"
+        style="@style/BigButton"
+        android:text="@string/voice_command"
+        android:textStyle="bold" />
+</LinearLayout>
